@@ -11,5 +11,5 @@ Descripción de los ficheros:
 - matr_turismos.csv--> archivo csv que muestra el dataset generado a través del código.
 - matr_turismos_spain.py--> muestra el código que se ha realizado en python para nuestro proyecto.
 - LICENSE.txt--> archivo de texto con la descripción de la licencia elegida.
-- geckodriver.exe--> archivo zip necesario para poder ejecutar el código correctamente y el uso de selenium en el mismo.
-- M2.851_Practica_1.pdf
+- geckodriver.exe--> archivo ZIP necesario para poder ejecutar el código correctamente y el uso de selenium en el mismo.
+- M2.851_Practica_1.pdf--> archivo PDF con las respuestas de la práctica 1.
